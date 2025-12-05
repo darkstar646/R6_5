@@ -95,7 +95,7 @@ public class Animation extends MyFrame2 {
             }
           
             setColor(0,0,0);
-            drawString(""+point,x2+45,y2+45,30);
+            drawString(""+point,x2+20,y2+60,50);
             
             if(point==0) {
             	break;
